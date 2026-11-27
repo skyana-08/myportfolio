@@ -1,5 +1,5 @@
 import { Download } from 'lucide-react'
-import cvImage from '../assets/Bryle CV.jpeg'
+import cvImage from '../assets/Bryle CV.jpg'
 import cvPdf from '../assets/Bryle CV.pdf'
 
 const facts = [
