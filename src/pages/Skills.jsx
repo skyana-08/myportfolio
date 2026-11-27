@@ -17,6 +17,8 @@ const departments = [
       'Web development (HTML, CSS, JavaScript)',
       'React.js development',
       'REST API integration',
+      'AI Specialist',
+      'AI Prompt Engineer',
     ],
   },
   {
